@@ -148,7 +148,7 @@ HomeChef follows a **Flutter + Firebase architecture** with external AI API inte
           │                    │                    │
           ▼                    ▼                    ▼
  ┌─────────────────┐  ┌──────────────────┐  ┌─────────────────┐
- │ Firebase Auth   │  │ Cloud Firestore  │  │ Firebase FCM   │
+ │ Firebase Auth   │  │ Cloud Firestore  │  │ Firebase FCM    │
  │                 │  │                  │  │                 │
  │ Login/Register  │  │ Users            │  │ Push Alerts     │
  │ Session         │  │ Recipes          │  │ FCM Tokens      │
