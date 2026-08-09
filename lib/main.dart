@@ -506,12 +506,12 @@ class _ChatbotScreenState extends State<ChatbotScreen> {
   TextEditingController controller = TextEditingController();
   List<Map<String, String>> messages = [];
 
-  static const String apiKey = "AIzaSyD9bwTFRPbUCg318JnFBxBVd4CUv4slkk";
+  static const String apiKey = "patse api key here";
 
   Future<String> getBotResponse(String userMessage) async {
     try {
       final url = Uri.parse(
-        "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$apiKey",
+        "paste chatbot url here",
       );
 
       final response = await http.post(
