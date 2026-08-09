@@ -302,7 +302,7 @@ flutter run
 
 ---
 
-# 📸 Screenshots
+# 🎬 App Demo & Screenshots
 
 <img width="343" height="745" alt="588054551-fe72445c-72ea-46f7-898b-ab540d267f35" src="https://github.com/user-attachments/assets/bf95e33c-15f4-4de1-ba59-4dde54372689" />
 <img width="356" height="747" alt="588054549-2720b745-93f9-498f-947e-d80fbb264bb4" src="https://github.com/user-attachments/assets/81e7871c-0487-4fce-bae7-35fbd296a145" />
@@ -325,9 +325,8 @@ flutter run
 <img width="351" height="747" alt="588054446-5e52f8cc-adc0-4c10-89cf-d4b7d2a0eb81" src="https://github.com/user-attachments/assets/ffd8eb4f-d719-4ceb-8107-eef52e94dc62" />
 
 
-🎬 App Demo
 
-Link - https://drive.google.com/file/d/1VAsA7flyukgGtjm_FwjRs17BcAAvZURb/view?usp=sharing
+Demo Video Link - https://drive.google.com/file/d/1VAsA7flyukgGtjm_FwjRs17BcAAvZURb/view?usp=sharing
 
 ---
 
