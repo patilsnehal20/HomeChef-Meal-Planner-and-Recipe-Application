@@ -191,9 +191,7 @@ HomeChef follows a **Flutter + Firebase architecture** with external AI API inte
                      │ User Activity & │
                      │ Usage Analysis  │
                      └─────────────────┘
-
-
-
+```
 ### Main Application Flow
 
 User → Flutter UI → Application Logic & Services → Firebase / External Services → Response / Data → Flutter UI
@@ -217,10 +215,6 @@ User → Flutter UI → Application Logic & Services → Firebase / External Ser
 - **Push Notifications:** Firebase Cloud Messaging → Device Notification Handling
 
 - **Analytics:** Application Usage → Firebase Analytics → Firebase Console
-
-
-```
-
 ---
 
 # 🗄️ Database
