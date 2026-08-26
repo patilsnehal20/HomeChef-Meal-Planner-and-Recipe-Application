@@ -191,6 +191,34 @@ HomeChef follows a **Flutter + Firebase architecture** with external AI API inte
                      │ User Activity & │
                      │ Usage Analysis  │
                      └─────────────────┘
+
+
+
+### Main Application Flow
+
+User → Flutter UI → Application Logic & Services → Firebase / External Services → Response / Data → Flutter UI
+
+#### Key Functional Flows
+
+- **Login & Registration:** Flutter UI → Firebase Authentication → User Session → Home Dashboard
+
+- **Recipe Discovery:** Flutter UI → Cloud Firestore → Recipe Data → Recipe Details
+
+- **Favourites:** Flutter UI → Cloud Firestore → Real-time Updates → Favourite Recipes
+
+- **Meal Planning:** Flutter UI → Meal Planning & Nutrition Logic → Cloud Firestore → Meal Plan & Calorie Progress
+
+- **Profile Image:** Flutter UI → Image Picker & Cropper → Firebase Storage → Profile Image
+
+- **AI Assistant:** Chatbot UI → Gemini 2.5 Flash API → AI Response → Chatbot UI
+
+- **Meal Reminders:** Meal Planner → Notification Scheduling → Local Notifications
+
+- **Push Notifications:** Firebase Cloud Messaging → Device Notification Handling
+
+- **Analytics:** Application Usage → Firebase Analytics → Firebase Console
+
+
 ```
 
 ---
