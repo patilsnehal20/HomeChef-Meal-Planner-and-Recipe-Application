@@ -139,33 +139,58 @@ HomeChef provides an integrated solution where users can:
 HomeChef follows a **Flutter + Firebase architecture** with external AI API integration.
 
 ```text
-                    ┌──────────────────────┐
-                    │      HomeChef App    │
-                    │     Flutter + Dart   │
-                    └──────────┬───────────┘
-                               │
-          ┌────────────────────┼────────────────────┐
-          │                    │                    │
-          ▼                    ▼                    ▼
- ┌─────────────────┐  ┌──────────────────┐  ┌─────────────────┐
- │ Firebase Auth   │  │ Cloud Firestore  │  │ Firebase FCM    │
- │                 │  │                  │  │                 │
- │ Login/Register  │  │ Users            │  │ Push Alerts     │
- │ Session         │  │ Recipes          │  │ FCM Tokens      │
- └─────────────────┘  │ Favourites       │  └─────────────────┘
-                      │ Meal Planner     │
-                      └─────────┬────────┘
-                                │
-                     ┌──────────┴──────────┐
-                     │                     │
-                     ▼                     ▼
-              ┌───────────────┐   ┌────────────────────┐
-              │ Gemini API    │   │ Flutter Services   │
-              │               │   │                    │
-              │ AI Chatbot    │   │ TTS                │
-              └───────────────┘   │ Local Notifications│
-                                  │ Image Processing   │
-                                  └────────────────────┘
+                              ┌──────────────────────────┐
+                              │        HomeChef          │
+                              │   Flutter + Dart App     │
+                              └────────────┬─────────────┘
+                                           │
+                    ┌──────────────────────┼──────────────────────┐
+                    │                      │                      │
+                    ▼                      ▼                      ▼
+          ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+          │ User Interface  │    │ Application      │    │ External        │
+          │                 │    │ Logic & Services │    │ Services        │
+          │                 │    │                  │    │                 │
+          │ • Authentication│    │ • Nutrition      │    │ • Gemini AI API │
+          │ • Home Dashboard│    │   Calculation    │    │ • Text-to-Speech│
+          │ • Recipe Search │    │ • Meal Planning  │    │ • Local         │
+          │ • Recipe Details│    │ • Recipe Search  │    │   Notifications │
+          │ • Favourites    │    │ • Image Handling │    │                 │
+          │ • Meal Planner  │    │ • Reminder       │    └─────────────────┘
+          │ • Profile       │    │   Scheduling     │
+          │ • AI Chatbot    │    └────────┬─────────┘
+          └────────┬────────┘             │
+                   │                      │
+                   └──────────┬───────────┘
+                              │
+                              ▼
+                   ┌──────────────────────┐
+                   │       Firebase       │
+                   │ Backend as a Service │
+                   └──────────┬───────────┘
+                              │
+          ┌───────────────────┼────────────────────┬───────────────────┐
+          │                   │                    │                   │
+          ▼                   ▼                    ▼                   ▼
+ ┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐
+ │ Firebase Auth   │ │ Cloud Firestore │ │ Firebase Storage│ │ Firebase Cloud  │
+ │                 │ │                 │ │                 │ │ Messaging       │
+ │ Login/Register  │ │ • User Data     │ │ Profile Images  │ │ Push            │
+ │ User Session    │ │ • Recipes       │ │                 │ │ Notifications   │
+ └─────────────────┘ │ • Favourites    │ └─────────────────┘ │ FCM Token       │
+                     │ • Meal Plans    │                     └─────────────────┘
+                     │ • Nutrition Data│
+                     └─────────────────┘
+
+                              │
+                              ▼
+                     ┌─────────────────┐
+                     │ Firebase        │
+                     │ Analytics       │
+                     │                 │
+                     │ User Activity & │
+                     │ Usage Analysis  │
+                     └─────────────────┘
 ```
 
 ---
