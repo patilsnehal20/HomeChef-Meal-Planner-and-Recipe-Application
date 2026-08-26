@@ -1,6 +1,6 @@
 # 🍳 HomeChef — AI-Powered Meal Planner & Recipe App
 
-**HomeChef** is a Flutter-based Android application that combines **recipe discovery, personalized nutrition, weekly meal planning, reminders, and AI assistance** in one platform.
+**HomeChef** is a Flutter-based Android application that combines **recipe discovery, personalized nutrition, weekly meal planning, meal reminders, and AI-powered assistance** in a single platform.
 
 It helps users decide what to cook, find recipes using available ingredients, understand their daily nutrition goals, plan meals for the week, and get AI-powered cooking and nutrition assistance.
 
@@ -18,7 +18,7 @@ People often struggle with:
 * Following cooking instructions while preparing food
 * Getting quick cooking and nutrition advice
 
-Most recipe apps focus mainly on recipe discovery without combining these features into one personalized platform.
+These challenges often require users to rely on multiple applications or manually manage their meals and nutrition information.
 
 ---
 
@@ -57,7 +57,7 @@ HomeChef provides an integrated solution where users can:
 - View detailed recipe information
 - Ingredients and step-by-step cooking instructions
 - Recipe images, calories, cooking time, and difficulty
-- Adjustable serving count
+- Adjustable serving count in the recipe view
 
 ### 🔊 Voice Cooking Instructions
 
@@ -72,7 +72,7 @@ HomeChef provides an integrated solution where users can:
 - Weekly planning from Monday to Sunday
 - Stores meal plans in Firestore
 - Select recipes for individual meal slots
-- Displays daily calorie progress
+- Displays selected day's planned meal calories against the user's daily calorie goal
 - Custom meal times
 - Scheduled daily meal reminders
 
@@ -192,7 +192,7 @@ mealPlanner
 ### `favourites`
 
 ```text
-users/{uid}/favourites/{recipeId}
+users/{uid}/favorites/{recipeId}
 ```
 
 Stores favourite recipe information and timestamp.
@@ -233,9 +233,11 @@ lib/
 ├── meal_planner_screen.dart
 ├── recipe_screen.dart
 ├── recipe_detail_screen.dart
-├── chatbot_screen.dart
 ├── firebase_service.dart
 ├── user_model.dart
+├── calculator.dart
+├── storage_service.dart
+├── favourite_screen.dart
 ```
 
 ---
